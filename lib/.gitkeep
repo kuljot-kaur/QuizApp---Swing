@@ -1,0 +1,1 @@
+# Keep the lib directory in git; place your JDBC driver JARs here (e.g. mysql-connector-java.jar)
